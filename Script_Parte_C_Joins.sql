@@ -1,3 +1,7 @@
+-- ============================================================================
+-- PARTE C (1/3): DQL - JOINs
+-- ============================================================================
+
 -- C1. INNER JOIN: lista cada producto con su categoría y precio.
 -- Se usa INNER JOIN porque solo muestra registros que tienen coincidencia en ambas tablas.
 -- ¿Por qué no aparece el Cable HDMI? Porque su id_categoria es NULL y no coincide con ninguna categoría.
